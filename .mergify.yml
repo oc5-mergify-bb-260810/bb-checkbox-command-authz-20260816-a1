@@ -1,0 +1,13 @@
+merge_queue:
+  queue_controls_comment: true
+
+commands_restrictions:
+  queue:
+    conditions:
+      - sender = onecursor6-oss
+
+queue_rules:
+  - name: default
+    queue_conditions: []
+    merge_conditions:
+      - label = BB_NEVER_MERGE_CHECKBOX_Q7N4
